@@ -28,16 +28,72 @@
 ### 2. **Said Akar**
 - **Rol:** Vicepresidente senior de Ventas de Infrastructure Solutions Group para EMEA de Dell Technologies
 - **Tema:** "Cómo afrontar la nueva era de la inteligencia artificial a través de una estrategia integrada basada en modernización del centro de datos, escalabilidad de la IA y evolución del puesto de trabajo digital"
-- **Puntos clave:**
-  - La jornada de la IA ha evolucionado en 4 fases:
-    - **Año 1 (2022):** Año de los chatbots
-    - **Año 2:** Aplicaciones empresariales
-    - **Año 3:** Modelo de lenguaje general
-    - **Año 4:** Agentes autónomos
-  - La IA va a redefinir la forma de vivir y hacer negocios
-  - Importancia de traducir ideas de los clientes a innovación y tecnología
-  - La IA está impactando la forma de vivir y hacer negocios
-  - Necesidad de prepararse para la nueva era de la IA
+- **Puntos clave (EXTRAÍDOS DEL TRANSCRIPT COMPLETO):**
+  - **La jornada de la IA en 4 fases:**
+    - **Año 1 (2022):** Año de los chatbots - "most organizations large organizations who had the money, the talent, the time to go and invest on building a large language model and trainer they started investing and embarking the AI journey"
+    - **Año 2:** Soluciones "off the shelf" disponibles - "we started to see things picking up in year two and more importantly being simplified. We started to see off the shelf solutions available for immediate consumptions. It's no longer about large language model. We started to see small language models"
+    - **Año 3:** IA industrializada - "The third year we started seeing AI being industrialized"
+    - **Año 4:** Año de la acción - "Year four is the year of action. This is where we should not stop at chatbots. This is where you should not s[tall at pilotings]"
+  
+  - **Regla #1: Medir Return on Investment (ROI)**
+    - "Don't waste any time, any efforts, any money on any AI project unless you can measure the return on investment"
+    - "No matter how cool this is, remember AI is about the business outcomes"
+    - "We're not doing AI because it's a cool idea. We're doing AI in order to change things to make it more effective to deliver better business outcomes"
+    - "If you cannot prove to your executives, if you cannot prove to your CFO that investing on this AI project has a measurable return on investment, don't do it"
+  
+  - **Regla #2: No estancarse en pilotajes**
+    - "Don't stall at pilotings"
+    - "You really need to cater for your production environment from the very beginning"
+    - "A lot of organizations are stalling at pilots not because the pilots is failing. Actually, it's working. But what happens of the pilot? They meet the real world. And good luck with that. That's your production environment"
+    - "Therefore, when you think of an AI project, it's very important to really cater for your production and design things from day one for your production environment"
+  
+  - **Regla #3: No es solo una idea cool**
+    - "AI is about the business outcomes. We're not doing AI because it's a cool idea. We're doing AI in order to change things to make it more effective to deliver better business outcomes"
+    - "If you cannot prove to your executives, if you cannot prove to your CFO that investing on this AI project has a measurable return on investment, don't do it"
+  
+  - **IA Agentes y reemplazo de tareas**
+    - "Don't list those AI agents as part members of your organization. Don't put them on your workshop. They're not here to replace your employees or replace you"
+    - "It's making my job much more efficient to go and spend time in more productive things"
+    - "There are so many types of agents but with all the analysis and for the sake of time I'm not going through this. We also discover that regardless of all these type of agents and how they will emerge there is also something called human that won't be replaced. We're talking about empathy about communication and many things"
+    - "And the key thing is how we can work all of us together between the agents that are going to replace certain tasks and the human"
+  
+  - **Costos y Tokenomics**
+    - "The new word is to talk toomics"
+    - "And I'm sure a lot of the CFOs, CXOs are looking into this and this is something that you really need to worry about and I understand it's not easy and you must have a lot of best practices and do it in the right way which I'm going to share certain examples later on in order to make sure that you keep this under control"
+    - "Now in any organization your developer can do a mistake. Again it's a mistake and consume millions of tokens and you can end up having a bill"
+    - "You need to take a look at the cost and how we can control the cost and keep it under control"
+  
+  - **Infraestructura y Modernización**
+    - "When you build your infrastructure, you don't build it for few months or for a year. You build your infrastructure for years to come and when you build it two years ago, you did not know that there is a new modern workload called the antic AI which operates completely different than the normal workloads that we were handling in the past years and decades"
+    - "And this is where it there is a necessity to modernize and be ready for this"
+    - "When I say modernize the infrastructure and your data center does not mean throw everything and start from scratch is to build on what you have and this is where we would like to help you and partner with you in order to show you how you can do that"
+    - "The survey that Isabel was showing you some numbers of it this is the same survey again two third of the respondents here in D are agreeing with what I just said in terms of modernizing the data center and they're saying their infrastructure is not ready for the AI workload which is in line with the example I just shared with you about two years ago entic AI in building your infrastruc"
+    - "for these three parts let me start with the first one modernizing the data center"
+    - "AI is not a project on its own. AI is about security is about infrastructure is about uh workplace all of those are connected with each others"
+  
+  - **Crecimiento Empresarial con IA**
+    - "Two years ago, our revenue as a business was 90 billion. This year we are anticipating to exceed 200 billion. In less than two years we're adding more than 10 billion"
+    - "We added more than billion in less than two years while we are controlling the opax and expenses"
+    - "This time we are achieving hyper growth while we are reducing OPEX and controlling expenses because of the use of AI"
+    - "And that is massive"
+  
+  - **Agentes de IA no reemplazan trabajos**
+    - "Don't put them on your workshop. They're not here to replace your employees or replace you"
+    - "It doesn't get sick, it doesn't complain. It works 24 by7. It makes my life much more efficient. It's not replacing my job. Actually, it's making my job much more efficient to go and spend time in more productive things"
+    - "There are so many types of agents but with all the analysis and for the sake of time I'm not going through this. We also discover that regardless of all these type of agents and how they will emerge there is also something called human that won't be replaced. We're talking about empathy about communication and many things. And the key thing is how we can work all of us together between the agents that are going to replace certain tasks and the human"
+  
+  - **Era del AI Agents**
+    - "Are you ready for AI agents?"
+    - "Two years ago, most of us did not even hear about the AI agents yet. But you already build your infrastructure. And when you build your infrastructure, you don't build it for few months or for a year. You build your infrastructure for years to come and when you build it two years ago, you did not know that there is a new modern workload called the antic AI which operates completely different than the normal workloads that we were handling in the past years and decades"
+    - "And this is where it there is a necessity to modernize and be ready for this"
+    - "But when I say modernize the infrastructure and your data center does not mean throw everything and start from scratch is to build on what you have and this is where we would like to help you and partner with you in order to show you how you can do that. The other one as we said you need to scale AI in production and not to stall in in pilotings and with confidence but very important what to go through the right things you need and best practices you need to have in place in order to make it happen. And last but not least a lot of those decisions are happening at the end user side a lot of this intelligence is happening in the hands of those users us you and as well modernizing the workplace is also part of this ladies and gentlemen this is one project when you think of AI AI is not a project on its own AI is about security is about infrastructure is about uh workplace all of those are connected with each others so for these three parts let me start with the first one modernizing the data center the survey that Isabel was showing you some numbers of it this is the same survey again two third of the respondents here in D are agreeing with what I just said in terms of modernizing the data center and they're saying their infrastructure is not ready for the AI workload which is in line with the example I just shared with you about two years ago entic AI in building your infrastruc"
+  
+  - **Prepararse para la era de los AI Agents**
+    - "Are you ready for AI agents?"
+    - "Two years ago, most of us did not even hear about the AI agents yet"
+    - "But you already build your infrastructure. And when you build your infrastructure, you don't build it for few months or for a year. You build your infrastructure for years to come and when you build it two years ago, you did not know that there is a new modern workload called the antic AI which operates completely different than the normal workloads that we were handling in the past years and decades"
+    - "And this is where it there is a necessity to modernize and be ready for this"
+    - "When I say modernize the infrastructure and your data center does not mean throw everything and start from scratch is to build on what you have and this is where we would like to help you and partner with you in order to show you how you can do that. The other one as we said you need to scale AI in production and not to stall in in pilotings and with confidence but very important what to go through the right things you need and best practices you need to have in place in order to make it happen. And last but not least a lot of those decisions are happening at the end user side a lot of this intelligence is happening in the hands of those users us you and as well modernizing the workplace is also part of this ladies and gentlemen this is one project when you think of AI AI is not a project on its own AI is about security is about infrastructure is about uh workplace all of those are connected with each others so for these three parts let me start with the first one modernizing the data center the survey that Isabel was showing you some numbers of it this is the same survey again two third of the respondents here in D are agreeing with what I just said in terms of modernizing the data center and they're saying their infrastructure is not ready for the AI workload which is in line with the example I just shared with you about two years ago entic AI in building your infrastruc"
 
 ### 3. **Ezequiel Sánchez** *(mencionado pero no apareció en transcript completo)*
 - **Rol:** Presidente ejecutivo de PLD Space
