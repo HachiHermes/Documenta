@@ -1,0 +1,27 @@
+proyecto: ToqueNizaCosecha
+fase: B - Investigacion
+
+supuestos:
+  s01_benchmark: PENDIENTE -- Agente 1 investigando ganaderiapiedranegra.com
+  s02_costes_blockchain: PENDIENTE -- Agente 4 buscando referencias costes
+  s03_normativa: PENDIENTE -- Agente 3 analizando MiCA/ECSPR/MiFID II
+  s04_modelo_token: DEFINIDO -- MVP transferible, "sin transferibilidad" v2
+  s05_openwebui: DEFINIDO -- Arquitectura VPS luis/lleo/peter ya_VALIDADA
+
+riesgos:
+  r01_costes_superiores: MITIGADO -- pending datos reales
+  r02_clasificacion_token: MITIGADO -- pending analisis legal
+  r03_baja_adopcion: MITIGADO -- pending benchmark propuesta valor
+  r04_rgpd_incumplimiento: MITIGADO -- Agente 3 tarea principal
+  r05_red_blockchain_caida: MITIGADO -- diseño con modo offline
+
+restricciones:
+  sin_produccion_codigo: CONFIRMADO
+  sin_claves_privadas: CONFIRMADO
+  presupuesto_infraestructura_mes: < €100
+  idioma_principal: Español
+  modelo_mvp: tokens_transferibles
+
+decisiones_v2:
+  modelo_token_solo_registro: NO_ES_MVP -- posponible a version 2
+  openwebui_nueva_infraestructura: NO -- usar arquitectura existente
